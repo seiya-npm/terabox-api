@@ -24,15 +24,15 @@
     },
     "dependencies": {
         "crc-32": "^1.2.2",
-        "filesize": "^11.0.22",
-        "tough-cookie": "^6.0.2",
-        "undici": "^8.9.0"
+        "filesize": "^11.0.35",
+        "tough-cookie": "^6.1.0",
+        "undici": "^8.14.1"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
         "docdash": "^2.0.2",
-        "eslint": "^10.8.0",
-        "globals": "^17.8.0",
+        "eslint": "^10.16.0",
+        "globals": "^17.15.0",
         "jsdoc": "^4.0.5"
     }
 }
